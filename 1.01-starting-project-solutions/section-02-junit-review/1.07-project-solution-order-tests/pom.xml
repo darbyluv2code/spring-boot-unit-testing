@@ -9,8 +9,7 @@
     <version>1.0</version>
 
     <properties>
-        <maven.compiler.source>26</maven.compiler.source>
-        <maven.compiler.target>26</maven.compiler.target>
+        <maven.compiler.release>27</maven.compiler.release>
     </properties>
 
     <dependencies>

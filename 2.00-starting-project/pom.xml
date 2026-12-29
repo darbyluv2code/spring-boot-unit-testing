@@ -15,7 +15,7 @@
 	<version>1.0.0</version>
 
 	<properties>
-		<java.version>26</java.version>
+		<java.version>27</java.version>
 		<argLine></argLine>
 	</properties>
 
