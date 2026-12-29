@@ -1,5 +1,7 @@
 # Spring Boot 4 Unit Testing
 
+[![Build Status](https://github.com/darbyluv2code/spring-boot-unit-testing/actions/workflows/build.yml/badge.svg)](https://github.com/darbyluv2code/spring-boot-unit-testing/actions/workflows/build.yml)
+
 Source code for the course: [Spring Boot 4 Unit Testing](http://www.luv2code.com/spring-boot-unit-testing-github)
 
 If you have questions or need tech support, post your questions to the [classroom discussion forum](http://www.luv2code.com/spring-boot-unit-testing-github).
