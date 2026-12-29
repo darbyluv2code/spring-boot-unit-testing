@@ -1,14 +1,11 @@
 package com.luv2code.springmvc;
 
 import com.luv2code.springmvc.models.CollegeStudent;
-import com.luv2code.springmvc.models.GradebookCollegeStudent;
 import com.luv2code.springmvc.repository.StudentDao;
-import com.luv2code.springmvc.service.StudentAndGradeService;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
-import org.mockito.Mock;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.autoconfigure.web.servlet.AutoConfigureMockMvc;
 import org.springframework.boot.test.context.SpringBootTest;
@@ -22,13 +19,7 @@ import org.springframework.test.web.servlet.MvcResult;
 import org.springframework.test.web.servlet.request.MockMvcRequestBuilders;
 import org.springframework.web.servlet.ModelAndView;
 
-import java.util.ArrayList;
-import java.util.Arrays;
-import java.util.List;
-
-import static org.junit.jupiter.api.Assertions.assertIterableEquals;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
-import static org.mockito.Mockito.when;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.post;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
 
@@ -44,9 +35,6 @@ public class GradebookControllerTest {
 
     @Autowired
     private MockMvc mockMvc;
-
-    @Mock
-    private StudentAndGradeService studentAndGradeServiceMock;
 
     @Autowired
     private StudentDao studentDao;
@@ -67,18 +55,6 @@ public class GradebookControllerTest {
 
     @Test
     public void getStudentsHttpRequest() throws Exception {
-
-        CollegeStudent studentOne = new GradebookCollegeStudent("Eric", "Roby",
-                        "eric_roby@luv2code_school.com");
-
-        CollegeStudent studentTwo = new GradebookCollegeStudent("Chad", "Darby",
-                "chad_darby@luv2code_school.com");
-
-        List<CollegeStudent> collegeStudentList = new ArrayList<>(Arrays.asList(studentOne, studentTwo));
-
-        when(studentAndGradeServiceMock.getGradebook()).thenReturn(collegeStudentList);
-
-        assertIterableEquals(collegeStudentList, studentAndGradeServiceMock.getGradebook());
 
         MvcResult mvcResult = mockMvc.perform(MockMvcRequestBuilders.get("/"))
                 .andExpect(status().isOk()).andReturn();
