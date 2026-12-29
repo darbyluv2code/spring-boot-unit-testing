@@ -4,6 +4,12 @@ Source code for the course: [Spring Boot Unit Testing](http://www.luv2code.com/s
 
 If you have questions or need tech support, post your questions to the [classroom discussion forum](http://www.luv2code.com/spring-boot-unit-testing-github).
 
+## Versions
+
+This repository uses **Spring Boot 4.2.1** with **Java 27**.
+
+The source code for Spring Boot 3 is available at the tag [spring-boot-3-final](https://github.com/darbyluv2code/spring-boot-unit-testing/tree/spring-boot-3-final).
+
 Happy coding!
 
 [<img src="images/spring-boot-unit-testing-thumbnail.png">](http://www.luv2code.com/spring-boot-unit-testing-github)
