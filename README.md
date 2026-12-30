@@ -10,6 +10,8 @@ If you have questions or need tech support, post your questions to the [classroo
 
 This repository uses **Spring Boot 4.2.1** with **Java 27**.
 
+The tests in section 13 (Testcontainers) need Docker running on your computer.
+
 Happy coding!
 
 [<img src="images/spring-boot-unit-testing-thumbnail.png">](http://www.luv2code.com/spring-boot-unit-testing-github)
