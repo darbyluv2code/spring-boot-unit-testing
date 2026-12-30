@@ -27,7 +27,7 @@ jobs:
             path: "3.01-starting-project-solutions/section-09-*"
           - name: "Sections 10-11: SQL Scripts and Student Information"
             path: "3.01-starting-project-solutions/section-1*"
-          - name: "Section 12: REST APIs"
+          - name: "Sections 12-13: REST APIs and Testcontainers"
             path: "4.*"
 
     steps:
